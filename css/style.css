@@ -1,0 +1,181 @@
+/* ================================
+   General Styles
+================================ */
+body {
+  font-family: "Poppins", sans-serif;
+  color: #343434;
+  line-height: 1.8;
+}
+
+h2 {
+  font-weight: 700;
+  font-size: 36px;
+  margin-bottom: 20px;
+  position: relative;
+  display: inline-block;
+}
+
+h2::after {
+  content: "";
+  width: 60%;
+  height: 3px;
+  background: #ffc107;
+  position: absolute;
+  left: 20%;
+  bottom: -10px;
+}
+
+/* ================================
+   Navbar
+================================ */
+.navbar {
+  transition: background 0.3s;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+  color: #fff;
+  margin: 0 10px;
+  font-weight: 500;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: #ffc107;
+}
+
+/* ================================
+   Hero Section
+================================ */
+.hero {
+  height: 100vh;
+  background: url('https://routeegy.github.io/Daniels/images/bg.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+
+.hero h5 {
+  font-size: 22px;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: 60px;
+  font-weight: 700;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* ================================
+   About
+================================ */
+#about p {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* ================================
+   Services
+================================ */
+#services i {
+  color: #ffc107;
+  margin-bottom: 15px;
+}
+
+#services h5 {
+  font-weight: 600;
+}
+
+/* ================================
+   Portfolio
+================================ */
+#portfolio img {
+  border-radius: 10px;
+  transition: transform 0.4s;
+}
+
+#portfolio img:hover {
+  transform: scale(1.05);
+}
+
+/* ================================
+   Counter
+================================ */
+#counter h3 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #ffc107;
+}
+
+#counter p {
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+/* ================================
+   Testimonials
+================================ */
+#testimonials {
+  background: #f8f9fa;
+  padding: 80px 0;
+}
+
+.swiper-slide {
+  background: #fff;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+}
+
+.swiper-slide p {
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+/* ================================
+   Team
+================================ */
+#team img {
+  border-radius: 50%;
+  transition: transform 0.3s;
+}
+
+#team img:hover {
+  transform: scale(1.05);
+}
+
+/* ================================
+   Contact
+================================ */
+#contact input, 
+#contact textarea {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+#contact button {
+  background: #ffc107;
+  border: none;
+  padding: 10px 25px;
+  font-weight: 600;
+  border-radius: 25px;
+}
+
+#contact button:hover {
+  background: #e0a800;
+}
+
+/* ================================
+   Footer
+================================ */
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 14px;
+}
